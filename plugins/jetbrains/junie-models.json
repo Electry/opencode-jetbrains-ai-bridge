@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "junie": {
-    "version": "4100.8",
+    "version": "4171.7",
     "platform": "linux-aarch64",
-    "downloadUrl": "https://github.com/JetBrains/junie/releases/download/4100.8/junie-release-4100.8-linux-aarch64.zip",
-    "sha256": "5d7df32781097babd2060f2d480d4606e80c25171256d3f43d5bf75da0f585c3"
+    "downloadUrl": "https://github.com/JetBrains/junie/releases/download/4171.7/junie-release-4171.7-linux-aarch64.zip",
+    "sha256": "dccd48c0d148644a16f79665db70cac7c1510f087aab32ab23f6f1d396aba8df"
   },
-  "applicationJarSha256": "9b02bac368ff5ea17aecc35bd5dc8d193978b2edd9366f6d493727a88f6538d0",
+  "applicationJarSha256": "35046a7f43a827a7499c24bcca39b4af628c901a019262b3e1f88dc27328fe81",
   "extractor": {
     "decompiler": "CFR 0.152",
     "sha256": "f686e8f3ded377d7bc87d216a90e9e9512df4156e75b06c655a16648ae8765b2"
   },
   "pricingUnit": "per-million-tokens",
   "notes": "Token cost estimates from Junie's model definitions. Actual billing and model access depend on your account. Includes older and experimental models.",
-  "totalBundledModels": 88,
+  "totalBundledModels": 77,
   "models": [
     {
       "id": "Qwen/Qwen3.6-27B-FP8",
@@ -436,21 +436,6 @@
       }
     },
     {
-      "id": "gemini-3-pro-preview",
-      "provider": "Google",
-      "sourceSymbol": "GEMINI_3_0_PRO_PREVIEW",
-      "pricing": {
-        "input": 2,
-        "output": 12,
-        "cacheRead": 0.2,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 1048576
-      }
-    },
-    {
       "id": "gemini-3.1-flash-lite",
       "provider": "Google",
       "sourceSymbol": "GEMINI_3_1_FLASH_LITE",
@@ -503,21 +488,6 @@
         "input": 0.25,
         "output": 1.5,
         "cacheRead": 0.025,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 1048576
-      }
-    },
-    {
-      "id": "gemini-3.6-flash",
-      "provider": "Google",
-      "sourceSymbol": "GEMINI_3_6_FLASH",
-      "pricing": {
-        "input": 0.75,
-        "output": 3.75,
-        "cacheRead": 0.075,
         "cacheWrite": 0
       },
       "limits": {
@@ -593,6 +563,21 @@
         "input": 1.5,
         "output": 7.5,
         "cacheRead": 0.075,
+        "cacheWrite": 0
+      },
+      "limits": {
+        "output": null,
+        "context": 1048576
+      }
+    },
+    {
+      "id": "gemini-4-neon",
+      "provider": "Google",
+      "sourceSymbol": "GEMINI_4_NEON",
+      "pricing": {
+        "input": 3,
+        "output": 15,
+        "cacheRead": 0.15,
         "cacheWrite": 0
       },
       "limits": {
@@ -781,111 +766,6 @@
       }
     },
     {
-      "id": "gpt-4.1-2025-04-14",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_1_2025_04_14",
-      "pricing": {
-        "input": 2,
-        "output": 8,
-        "cacheRead": 0.5,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 1047576
-      }
-    },
-    {
-      "id": "gpt-4.1-mini-2025-04-14",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_1_MINI_2025_04_14",
-      "pricing": {
-        "input": 0.4,
-        "output": 1.6,
-        "cacheRead": 0.1,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 1047576
-      }
-    },
-    {
-      "id": "gpt-4.5-preview-2025-02-27",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_5_PREVIEW_2025_02_27",
-      "pricing": {
-        "input": 75,
-        "output": 150,
-        "cacheRead": 0,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 128000
-      }
-    },
-    {
-      "id": "gpt-4o",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_O",
-      "pricing": {
-        "input": 5,
-        "output": 15,
-        "cacheRead": 0,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 128000
-      }
-    },
-    {
-      "id": "gpt-4o-2024-08-06",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_O_2024_08_06",
-      "pricing": {
-        "input": 2.5,
-        "output": 10,
-        "cacheRead": 1.25,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 128000
-      }
-    },
-    {
-      "id": "gpt-4o-2024-11-20",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_O_2024_11_20",
-      "pricing": {
-        "input": 2.5,
-        "output": 10,
-        "cacheRead": 1.25,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 128000
-      }
-    },
-    {
-      "id": "gpt-4o-mini-2024-07-18",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_4_O_MINI_2024_07_18",
-      "pricing": {
-        "input": 0.15,
-        "output": 0.6,
-        "cacheRead": 0.075,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 128000
-      }
-    },
-    {
       "id": "gpt-4o-transcribe",
       "provider": "OpenAI",
       "sourceSymbol": "GPT_4_O_TRANSCRIBE",
@@ -898,51 +778,6 @@
       "limits": {
         "output": null,
         "context": null
-      }
-    },
-    {
-      "id": "gpt-5-2025-08-07",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_5_2025_08_07",
-      "pricing": {
-        "input": 1.25,
-        "output": 10,
-        "cacheRead": 0.125,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 400000
-      }
-    },
-    {
-      "id": "gpt-5-mini-2025-08-07",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_5_MINI_2025_08_07",
-      "pricing": {
-        "input": 0.25,
-        "output": 2,
-        "cacheRead": 0.025,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 400000
-      }
-    },
-    {
-      "id": "gpt-5-nano-2025-08-07",
-      "provider": "OpenAI",
-      "sourceSymbol": "GPT_5_NANO_2025_08_07",
-      "pricing": {
-        "input": 0.05,
-        "output": 0.4,
-        "cacheRead": 0.005,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 400000
       }
     },
     {
@@ -1261,6 +1096,21 @@
       }
     },
     {
+      "id": "junie-lite/gpt-6-luna",
+      "provider": "OpenAI",
+      "sourceSymbol": "JUNIE_LITE",
+      "pricing": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "limits": {
+        "output": null,
+        "context": 1000000
+      }
+    },
+    {
       "id": "grok-4.3",
       "provider": "XAI",
       "sourceSymbol": "GROK_4_3",
@@ -1318,21 +1168,6 @@
       "limits": {
         "output": null,
         "context": 500000
-      }
-    },
-    {
-      "id": "grok-code-fast-1-0825",
-      "provider": "XAI",
-      "sourceSymbol": "GROK_CODE_FAST_1",
-      "pricing": {
-        "input": 0.2,
-        "output": 1.5,
-        "cacheRead": 0.01,
-        "cacheWrite": 0
-      },
-      "limits": {
-        "output": null,
-        "context": 256000
       }
     }
   ]
